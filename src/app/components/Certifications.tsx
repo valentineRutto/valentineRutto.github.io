@@ -40,7 +40,7 @@ export function Certifications() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-50px' }}
           transition={{ duration: 0.5 }}
-          style={{ maxWidth: 360, marginLeft: 'auto', marginRight: 'auto' }}
+          style={{ maxWidth: 360, marginLeft: 0, marginRight: 'auto' }}
         >
           <Card
             sx={{
