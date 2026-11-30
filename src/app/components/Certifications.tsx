@@ -1,8 +1,19 @@
 import React from 'react';
-import { Box, Container, Card, CardContent, CardMedia, Typography, Button } from '@mui/material';
+import { Box, Container, Card, CardContent, CardMedia, Typography, Button, Chip, Stack } from '@mui/material';
 import { OpenInNew } from '@mui/icons-material';
 import { motion } from 'motion/react';
 import claudeCertification from '../../imports/claude.png';
+
+const certificationSkills = [
+  { label: 'Agent development', href: 'https://www.credly.com/skills/agent-development.b3367776' },
+  { label: 'Application Security', href: 'https://www.credly.com/skills/application-security' },
+  { label: 'Claude API integration', href: 'https://www.credly.com/skills/claude-api-integration' },
+  { label: 'Context engineering', href: 'https://www.credly.com/skills/context-engineering' },
+  { label: 'Eval & debugging', href: 'https://www.credly.com/skills/eval-debugging' },
+  { label: 'MCP Server Development', href: 'https://www.credly.com/skills/mcp-server-development' },
+  { label: 'Model Optimization', href: 'https://www.credly.com/skills/model-optimization' },
+  { label: 'Prompt Engineering', href: 'https://www.credly.com/skills/prompt-engineering' },
+];
 
 export function Certifications() {
   return (
@@ -72,9 +83,25 @@ export function Certifications() {
               <Typography variant="h5" component="h3" gutterBottom fontWeight={700}>
                 Certified Claude Developer
               </Typography>
-              <Typography variant="body2" color="text.secondary" sx={{ mb: 3, flexGrow: 1, lineHeight: 1.6 }}>
+              <Typography variant="body2" color="text.secondary" sx={{ mb: 3, lineHeight: 1.6 }}>
                 Verified credential demonstrating practical knowledge and skills in Claude development.
               </Typography>
+              <Stack direction="row" flexWrap="wrap" gap={1} mb={3}>
+                {certificationSkills.map((skill) => (
+                  <Chip
+                    key={skill.label}
+                    label={skill.label}
+                    size="small"
+                    component="a"
+                    href={skill.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    clickable
+                    variant="outlined"
+                    sx={{ borderColor: 'rgba(255,255,255,0.2)', '&:hover': { borderColor: 'primary.main' } }}
+                  />
+                ))}
+              </Stack>
               <Box>
                 <Button
                   size="small"
