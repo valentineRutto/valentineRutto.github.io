@@ -4,6 +4,7 @@ import { OpenInNew } from '@mui/icons-material';
 import { motion } from 'motion/react';
 import claudeCertification from '../../imports/claude.png';
 import codexCertificate from '../../imports/codexudemy.jpg';
+import copilotLockup from '../../imports/Copilot_Lockup_White.png';
 
 const certificationSkills = [
   { label: 'Agent development', href: 'https://www.credly.com/skills/agent-development.b3367776' },
@@ -36,7 +37,7 @@ export function Certifications() {
           </Box>
         </motion.div>
 
-        <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', md: 'repeat(2, 360px)' }, gap: 4, justifyContent: 'start' }}>
+        <Box sx={{ display: 'grid', gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, 360px)', lg: 'repeat(3, 360px)' }, gap: 4, justifyContent: 'start' }}>
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -157,6 +158,70 @@ export function Certifications() {
                     rel="noopener noreferrer"
                   >
                     View Certificate
+                  </Button>
+                </Box>
+              </CardContent>
+            </Card>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, margin: '-50px' }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+          >
+            <Card
+              sx={{
+                height: '100%',
+                display: 'flex',
+                flexDirection: 'column',
+                bgcolor: 'rgba(255,255,255,0.02)',
+                transition: 'transform 0.3s ease, border-color 0.3s ease',
+                '&:hover': {
+                  transform: 'translateY(-8px)',
+                  borderColor: 'primary.main',
+                },
+              }}
+            >
+              <Box
+                sx={{
+                  height: 300,
+                  display: 'flex',
+                  flexDirection: 'column',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: 2,
+                  bgcolor: 'linear-gradient(145deg, rgba(99,102,241,0.14), rgba(255,255,255,0.03))',
+                  borderBottom: '1px solid rgba(255,255,255,0.05)',
+                }}
+              >
+                <CardMedia
+                  component="img"
+                  image={copilotLockup}
+                  alt="GitHub Copilot credential"
+                  sx={{ maxWidth: 240, height: 'auto', objectFit: 'contain' }}
+                />
+                <Typography variant="overline" color="text.secondary" sx={{ letterSpacing: 1.5 }}>
+                  Microsoft Learn
+                </Typography>
+              </Box>
+
+              <CardContent sx={{ flexGrow: 1, display: 'flex', flexDirection: 'column', p: 3 }}>
+                <Typography variant="h5" component="h3" gutterBottom fontWeight={700}>
+                  GitHub Copilot
+                </Typography>
+                <Typography variant="body2" color="text.secondary" sx={{ mb: 3, flexGrow: 1, lineHeight: 1.6 }}>
+                  Microsoft Learn credential covering GitHub Copilot and AI-assisted software development workflows.
+                </Typography>
+                <Box>
+                  <Button
+                    size="small"
+                    startIcon={<OpenInNew />}
+                    href="https://learn.microsoft.com/en-us/users/valentinerutto-1948/transcript/vmp4qtmkk8ropwz?source=docs&tab=credentials-tab"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    View Credentials
                   </Button>
                 </Box>
               </CardContent>
