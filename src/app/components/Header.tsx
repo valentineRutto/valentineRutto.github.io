@@ -246,7 +246,7 @@ export function Header() {
                   </Button>
                 ))}
                 <Button variant="contained" color="primary" sx={{ ml: 2 }} onClick={() => setIsHireMeOpen(true)}>
-                  Hire Me
+                  Message
                 </Button>
               </Box>
 
@@ -328,7 +328,7 @@ export function Header() {
                 setIsHireMeOpen(true);
               }}
             >
-              Hire Me
+              Message
             </Button>
           </Box>
         </List>
