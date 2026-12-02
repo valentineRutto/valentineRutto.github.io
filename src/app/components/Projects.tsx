@@ -8,6 +8,7 @@ import rick from '../../imports/rick.png';
 import majibu from '../../imports/majibuai.gif';
 import orbmotion from '../../imports/searching.gif';
 import offlineCountryPicker from '../../imports/offline-country-picker.png';
+import streamrendered from '../../imports/streamrendered.gif';
 
 type ProjectItem = {
   title: string;
@@ -46,6 +47,14 @@ const apps: ProjectItem[] = [
 ];
 
 const libraries: ProjectItem[] = [
+  {
+    title: "Stream Markdown Compose",
+    description: "A Jetpack Compose library for live Markdown rendering in AI chat UIs. Supports streaming, code highlighting, tables, task lists and more.",
+    image: streamrendered,
+    tags: ["AI chat UI","Markdown parser","Kotlin","Compose","LLMs","Streaming","Kotlin Flows"],
+    live: "https://central.sonatype.com/artifact/io.github.valentinerutto/streammarkdowncompose",
+    github: "https://github.com/valentineRutto/StreamMarkdownComposeLibrary"
+  },
   {
     title: "Offline country picker library",
     description: "A Jetpack Compose Android library for fully offline country selection, supporting searchable country names, country codes, phone codes, currencies, languages, and capitals with customizable UI and efficient performance.",
